@@ -23,6 +23,13 @@
       "logo":"/photo/logo.png",
       "logoLink":"https://www.elephantrobotics.com/myagv2023-jn-cn/",
       "logoLinkTitle":"返回 myAGV JN 2023 产品页",
+      "languageSwitch": {
+        "current": "zh-CN",
+        "alternateRoot": "/docs/myagv_jn23_en/",
+        "chapters": {
+          "7-ExamplesRobotsUsing/270.md": "7-ExamplesRobotsUsing/270_en.md"
+        }
+      },
       "favicon": "./favicon.ico"
     },
     "password": {

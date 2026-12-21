@@ -24,6 +24,13 @@
       "logo":"/photo/logo.png",
       "logoLink":"https://www.elephantrobotics.com/en/myagv-2023-pi-en/",
       "logoLinkTitle":"Back to the myAGV Pi 2023 product page",
+      "languageSwitch": {
+        "current": "en",
+        "alternateRoot": "/docs/myagv_pi23_cn/",
+        "chapters": {
+          "6-SDKDevelopment/6.2-ApplicationBaseROS1/6.2.6-Navigation-Map_Navigation.md": "6-SDKDevelopment/6.2-ApplicationBaseROS1/6.2.7-Navigation-Map_Navigation.md"
+        }
+      },
       "favicon": "./favicon.ico"
     },
     "password": {
