@@ -3,14 +3,12 @@
     "chapter-fold",
     "expandable-chapters",
     "back-to-top-button",
-    "password-z",
     "-lunr",
     "-search",
     "search-pro",
     "theme-fexa",
     "splitter",
-    "-sharing",
-	"klipse"
+    "-sharing"
   ],
   "variables": {
         "themeFexa":{
@@ -32,8 +30,6 @@
         }
       },
       "favicon": "./favicon.ico"
-    },
-    "password": {
     }
   }
 }
